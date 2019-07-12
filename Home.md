@@ -44,7 +44,6 @@ You need to create a .env file that looks like
 ```
 AUTH0_CLIENT_ID=5F4dR32kKqGFF6065DaDhYUKLxwqJD4D
 AUTH0_DOMAIN=seistech.auth0.com
-AUTH0_CLIENT_SECRET=XDwdLhXBc8LKWwgNdZtLnBssGYMVprIAhSNt8YfFCgQ_AcFElIqDjh1xkHYfHFpz
 AUTH0_CLIENT_SECRET=XLJKe56sFLJH4FLSZKcpfDG94DwdLhXBc8LKWwgNdZtLnBssGYMasdFasfgaHaS2
 AUTH0_CALLBACK_URL=http://localhost:3000/callback
 AUTH0_AUDIENCE=http://seistech.nz/api
